@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Rahul Verma",
+    "title": "Senior Full Stack Developer | React | Node.js | MongoDB",
+    "profile_url": "https://linkedin.com/in/rahul-verma"
+  },
+  {
+    "name": "Amit Singh",
+    "title": "Frontend Developer | React | JavaScript",
+    "profile_url": "https://linkedin.com/in/amit-singh"
+  },
+  {
+    "name": "Neha Sharma",
+    "title": "Backend Developer | Node.js | Express | MongoDB",
+    "profile_url": "https://linkedin.com/in/neha-sharma"
+  },
+  {
+    "name": "Pankaj Kumar",
+    "title": "MERN Stack Developer | React | Node | Express",
+    "profile_url": "https://linkedin.com/in/pankaj-kumar"
+  },
+  {
+    "name": "Sneha Gupta",
+    "title": "Software Engineer | JavaScript | React",
+    "profile_url": "https://linkedin.com/in/sneha-gupta"
+  },
+  {
+    "name": "Rohit Mishra",
+    "title": "Full Stack Engineer | Node.js | MongoDB | AWS",
+    "profile_url": "https://linkedin.com/in/rohit-mishra"
+  }
+]
